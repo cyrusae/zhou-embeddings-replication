@@ -26,6 +26,7 @@ byte-identical copies of the corresponding files there.
 | F-MRR / M-MRR per space | `wordpair_components` | `wordpair_components.py` (`ZHOU_CENTRE`) |
 | Masculine lead by cue type | `wordpair_cue_gradient` | `wordpair_cue_gradient.py` (`ZHOU_CENTRE`) |
 | Worked example | `wordpair_examples` | `wordpair_examples.py` |
+| Word-pair test as counts (top-1, which form wins) | `wordpair_counts` | `wordpair_counts.py` (`ZHOU_CENTRE`) |
 | Corrected attribute lists (deviation D1) | `attrfix_sensitivity` | affected scripts; see its README |
 | Flagged occupations removed (§4.5) | `list_audit` | sandbox reruns; see its README |
 | Epicene-anchor check (§4.5) | `epicene_check` | sandbox reruns; see its README |
