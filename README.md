@@ -49,9 +49,11 @@ list can be traced from rule to review to freeze. Builders: `zero_ref_lists.py`,
 
 **Defaults:** corrected attribute lists (`ZHOU_ATTR=published` reproduces the frozen originals);
 the released code's PCA centring (`ZHOU_CENTRE=midpoint` gives the centring the paper describes).
-The pre-registered result folders (`zhou_zero_point_*`, `wordpair_cues`) were frozen with the published
-lists, so rerun them with `ZHOU_ATTR=published` to reproduce those files exactly; with the default you get
-the corrected-list versions stored in `attrfix_sensitivity/`.
+Folders that use attribute words and predate the correction (the Table 1 reproductions `zhou_shift_*`,
+`zhou_hybrid_es`, `zhou_construct.json`, `zhou_sec43_44`, `zhou_figures`, and the pre-registered
+`zhou_zero_point_*`) were produced with the published lists: rerun them with `ZHOU_ATTR=published` to
+reproduce those files exactly (checked for `zhou_zero_point_es`). With the default you get the
+corrected-list versions in `attrfix_sensitivity/`. The word-pair studies use no attribute words.
 
 ## Commit hashes in the paper
 
