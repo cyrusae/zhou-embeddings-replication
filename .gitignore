@@ -1,0 +1,11 @@
+store/
+external/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+._*
+
+# paper drafts, plans and unsent author notes stay local
+drafts/

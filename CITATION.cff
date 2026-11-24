@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)"
+type: software
+version: 0.1.0
+date-released: 2026-11-23
+authors:
+  - family-names: "Eosphoros"
+    given-names: "Cyrus"
+    affiliation: "Seattle University"
+license: MIT   # code only; data/ is CC-BY-SA-4.0 (Wiktionary-derived), see README
+repository-code: "https://github.com/cyrusae/zhou-embeddings-replication"
+abstract: "Reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender: code, frozen word lists and results for every number and figure in the accompanying paper."
+keywords:
+  - word embeddings
+  - grammatical gender
+  - gender bias
+  - reproducibility
+# When a paper exists, add it here so `cite this repository` points at the paper:
+# preferred-citation:
+#   type: article
+#   title: "..."
+#   authors: [...]
+#   year: 2026
+#   doi: "..."
+references:
+  - type: conference-paper
+    title: "Examining Gender Bias in Languages with Grammatical Gender"
+    authors:
+      - family-names: "Zhou"
+        given-names: "Pei"
+      - family-names: "Shi"
+        given-names: "Weijia"
+      - family-names: "Zhao"
+        given-names: "Jieyu"
+      - family-names: "Huang"
+        given-names: "Kuan-Hao"
+      - family-names: "Chen"
+        given-names: "Muhao"
+      - family-names: "Cotterell"
+        given-names: "Ryan"
+      - family-names: "Chang"
+        given-names: "Kai-Wei"
+    collection-title: "Proceedings of EMNLP-IJCNLP 2019"
+    year: 2019
+    url: "https://arxiv.org/abs/1909.02224"
+  - type: conference-paper
+    title: "Measuring Gender Bias in Word Embeddings of Gendered Languages Requires Disentangling Grammatical Gender Signals"
+    authors:
+      - family-names: "Omrani Sabbaghi"
+        given-names: "Shiva"
+      - family-names: "Caliskan"
+        given-names: "Aylin"
+    collection-title: "Proceedings of AIES 2022"
+    year: 2022
+    doi: "10.1145/3514094.3534176"
