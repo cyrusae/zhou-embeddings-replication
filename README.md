@@ -49,6 +49,9 @@ list can be traced from rule to review to freeze. Builders: `zero_ref_lists.py`,
 
 **Defaults:** corrected attribute lists (`ZHOU_ATTR=published` reproduces the frozen originals);
 the released code's PCA centring (`ZHOU_CENTRE=midpoint` gives the centring the paper describes).
+The pre-registered result folders (`zhou_zero_point_*`, `wordpair_cues`) were frozen with the published
+lists, so rerun them with `ZHOU_ATTR=published` to reproduce those files exactly; with the default you get
+the corrected-list versions stored in `attrfix_sensitivity/`.
 
 ## Commit hashes in the paper
 
