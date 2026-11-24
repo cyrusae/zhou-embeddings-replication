@@ -41,7 +41,7 @@ Every figure script also writes each panel as its own PNG (`*_a.png`, `*_b.png`,
 **Documents** (`docs/`): the two pre-registrations (`zhou-zero-point-prereg.md`,
 `wordpair-cues-prereg.md`), the issue log (`upstream-issues.md`, Z-numbered; the paper's Appendix B
 uses B-labels with a Repo ID column pointing here), the Shift identity derivation (`zhou-shift-identity.md`),
-internal checks, and provenance. `docs/HISTORY-MAP.md` maps the commit hashes cited in the paper.
+internal checks, and provenance. `docs/blind-checks/` holds the task prompts and unedited reports of the four independent agent checks (paper Appendix F). `docs/HISTORY-MAP.md` maps the commit hashes cited in the paper.
 
 **Word lists** (`data/`): frozen lists used for scoring (`*_frozen_v1.csv`, `occupation_mapping_v1.csv`,
 `c1_nouns_*_v1.csv`) and the candidate and review files they were frozen from (`*_v0*.csv`), so each
