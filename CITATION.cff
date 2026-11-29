@@ -8,6 +8,7 @@ authors:
   - family-names: "Eosphoros"
     given-names: "Cyrus"
     affiliation: "Seattle University"
+    orcid: https://orcid.org/0009-0007-2630-4802
 license:
   - MIT          # code
   - CC-BY-SA-4.0 # data, results, docs; third-party word lists excepted, see README
