@@ -2,15 +2,17 @@ cff-version: 1.2.0
 message: "Please cite this release and the references for any upstream data you use. See docs/PROVENANCE.md for file-level citations."
 title: "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)"
 type: software
-version: 0.1.0
-date-released: 2026-11-23
+version: 0.2.0
+date-released: 2026-11-29
 authors:
   - family-names: "Eosphoros"
     given-names: "Cyrus"
     affiliation: "Seattle University"
-license: MIT   # Project software. See README for data and external input terms.
+license:
+  - MIT          # code
+  - CC-BY-SA-4.0 # data, results, docs; third-party word lists excepted, see README
 repository-code: "https://github.com/cyrusae/zhou-embeddings-replication"
-abstract: "Reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender. The release includes MIT-licensed analysis code, frozen word lists, and results. Wiktionary-derived data are CC BY-SA 4.0. See the README for external inputs and provenance."
+abstract: "Reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender. The release includes MIT-licensed analysis code, frozen word lists, and results. Data are CC BY-SA 4.0, except third-party word lists that the README lists separately. See the README for external inputs and provenance."
 keywords:
   - word embeddings
   - grammatical gender
@@ -91,3 +93,164 @@ references:
     collection-title: "Proceedings of the Thirteenth Language Resources and Evaluation Conference"
     year: 2022
     url: "https://aclanthology.org/2022.lrec-1.140/"
+  - type: conference-paper
+    title: "Word Translation Without Parallel Data"
+    authors:
+      - family-names: "Conneau"
+        given-names: "Alexis"
+      - family-names: "Lample"
+        given-names: "Guillaume"
+      - family-names: "Ranzato"
+        given-names: "Marc'Aurelio"
+      - family-names: "Denoyer"
+        given-names: "Ludovic"
+      - family-names: "Jégou"
+        given-names: "Hervé"
+    collection-title: "International Conference on Learning Representations (ICLR)"
+    year: 2018
+    url: "https://arxiv.org/abs/1710.04087"
+  - type: article
+    title: "Enriching Word Vectors with Subword Information"
+    authors:
+      - family-names: "Bojanowski"
+        given-names: "Piotr"
+      - family-names: "Grave"
+        given-names: "Edouard"
+      - family-names: "Joulin"
+        given-names: "Armand"
+      - family-names: "Mikolov"
+        given-names: "Tomas"
+    journal: "Transactions of the Association for Computational Linguistics"
+    volume: 5
+    year: 2017
+    doi: "10.1162/tacl_a_00051"
+  - type: conference-paper
+    title: "Learning Word Vectors for 157 Languages"
+    authors:
+      - family-names: "Grave"
+        given-names: "Edouard"
+      - family-names: "Bojanowski"
+        given-names: "Piotr"
+      - family-names: "Gupta"
+        given-names: "Prakhar"
+      - family-names: "Joulin"
+        given-names: "Armand"
+      - family-names: "Mikolov"
+        given-names: "Tomas"
+    collection-title: "Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)"
+    year: 2018
+    url: "https://aclanthology.org/L18-1550/"
+  - type: conference-paper
+    title: "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings"
+    authors:
+      - family-names: "Bolukbasi"
+        given-names: "Tolga"
+      - family-names: "Chang"
+        given-names: "Kai-Wei"
+      - family-names: "Zou"
+        given-names: "James"
+      - family-names: "Saligrama"
+        given-names: "Venkatesh"
+      - family-names: "Kalai"
+        given-names: "Adam"
+    collection-title: "Advances in Neural Information Processing Systems 29 (NIPS 2016)"
+    year: 2016
+    url: "https://arxiv.org/abs/1607.06520"
+  - type: software
+    title: "wordfreq"
+    authors:
+      - family-names: "Speer"
+        given-names: "Robyn"
+    version: "3.0.2"
+    year: 2022
+    doi: "10.5281/zenodo.7199437"
+  - type: article
+    title: "WordNet: A Lexical Database for English"
+    authors:
+      - family-names: "Miller"
+        given-names: "George A."
+    journal: "Communications of the ACM"
+    volume: 38
+    issue: 11
+    year: 1995
+    doi: "10.1145/219717.219748"
+  - type: book
+    title: "Natural Language Processing with Python"
+    authors:
+      - family-names: "Bird"
+        given-names: "Steven"
+      - family-names: "Klein"
+        given-names: "Ewan"
+      - family-names: "Loper"
+        given-names: "Edward"
+    publisher:
+      name: "O'Reilly Media"
+    year: 2009
+  - type: article
+    title: "The Glasgow Norms: Ratings of 5,500 Words on Nine Scales"
+    authors:
+      - family-names: "Scott"
+        given-names: "Graham G."
+      - family-names: "Keitel"
+        given-names: "Anne"
+      - family-names: "Becirspahic"
+        given-names: "Marc"
+      - family-names: "Yao"
+        given-names: "Bo"
+      - family-names: "Sereno"
+        given-names: "Sara C."
+    journal: "Behavior Research Methods"
+    volume: 51
+    year: 2019
+    doi: "10.3758/s13428-018-1099-3"
+  - type: article
+    title: "Word Embeddings Quantify 100 Years of Gender and Ethnic Stereotypes"
+    authors:
+      - family-names: "Garg"
+        given-names: "Nikhil"
+      - family-names: "Schiebinger"
+        given-names: "Londa"
+      - family-names: "Jurafsky"
+        given-names: "Dan"
+      - family-names: "Zou"
+        given-names: "James"
+    journal: "Proceedings of the National Academy of Sciences"
+    volume: 115
+    issue: 16
+    year: 2018
+    doi: "10.1073/pnas.1720347115"
+  - type: book
+    title: "Measuring Sex Stereotypes: A Multination Study"
+    authors:
+      - family-names: "Williams"
+        given-names: "John E."
+      - family-names: "Best"
+        given-names: "Deborah L."
+    edition: "Revised edition"
+    publisher:
+      name: "Sage"
+    year: 1990
+  - type: conference-paper
+    title: "SemEval-2017 Task 2: Multilingual and Cross-lingual Semantic Word Similarity"
+    authors:
+      - family-names: "Camacho-Collados"
+        given-names: "Jose"
+      - family-names: "Pilehvar"
+        given-names: "Mohammad Taher"
+      - family-names: "Collier"
+        given-names: "Nigel"
+      - family-names: "Navigli"
+        given-names: "Roberto"
+    collection-title: "Proceedings of the 11th International Workshop on Semantic Evaluation (SemEval-2017)"
+    year: 2017
+    doi: "10.18653/v1/S17-2002"
+  - type: data
+    title: "Labor Force Statistics from the Current Population Survey, annual averages, Table 11: Employed persons by detailed occupation, sex, race, and Hispanic or Latino ethnicity"
+    authors:
+      - name: "U.S. Bureau of Labor Statistics"
+    url: "https://www.bls.gov/cps/tables.htm"
+  - type: data
+    title: "Employed persons by detailed occupation (ISCO-08 two digit level) (lfsa_egai2d)"
+    authors:
+      - name: "Eurostat"
+    year: 2024

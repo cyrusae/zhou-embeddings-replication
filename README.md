@@ -37,11 +37,11 @@ Every figure script also writes each panel as its own PNG (`*_a.png`, `*_b.png`,
 
 **Word lists** (`data/`): frozen lists used for scoring (`*_frozen_v1.csv`, `occupation_mapping_v1.csv`, `c1_nouns_*_v1.csv`) and the candidate and review files they were frozen from (`*_v0*.csv`), so each list can be traced from rule to review to freeze. Builders: `zero_ref_lists.py`, `zero_ref_freeze.py` (zero-point anchors), `wp_cues_build.py`, `wp_cues_extras.py` (cues).
 
-**Defaults:** corrected attribute lists (`ZHOU_ATTR=published` reproduces the frozen originals); the released code's PCA centring `ZHOU_CENTRE=midpoint` gives the centring the paper describes). Folders that use attribute words and predate the correction (the Table 1 reproductions `zhou_shift_*`, `zhou_hybrid_es`, `zhou_construct.json`, `zhou_sec43_44`, `zhou_figures`, and the pre-registered `zhou_zero_point_*`) were produced with the published lists: rerun them with `ZHOU_ATTR=published` to use the historical inputs (the Spanish zero-point result was checked). Corrected-list results from the sensitivity reruns are in `results/attrfix_sensitivity/`. Run analyses in a separate copy if you want to keep the archived result files for comparison. The word-pair studies use no attribute words.
+**Defaults:** corrected attribute lists (`ZHOU_ATTR=published` reproduces the frozen originals); the released code's PCA centring (`ZHOU_CENTRE=midpoint` gives the centring the paper describes). Folders that use attribute words and predate the correction (the Table 1 reproductions `zhou_shift_*`, `zhou_hybrid_es`, `zhou_construct.json`, `zhou_sec43_44`, `zhou_figures`, and the pre-registered `zhou_zero_point_*`) were produced with the published lists: rerun them with `ZHOU_ATTR=published` to use the historical inputs (the Spanish zero-point result was checked). Corrected-list results from the sensitivity reruns are in `results/attrfix_sensitivity/`. Run analyses in a separate copy if you want to keep the archived result files for comparison. The word-pair studies use no attribute words.
 
 ## Commit hashes in the paper
 
-Development took place in `cyrusae/gender` under `embeddings/`. The paper cites commits from that history. The [history map](docs/HISTORY-MAP.md) records the correspondence with an earlier split and points to the scoring scripts and pre-registrations in this snapshot.
+Development took place in `cyrusae/gender` under `embeddings/`. The paper cites commits from that history. The [history map](docs/HISTORY-MAP.md) records the correspondence with an earlier split and points to the scoring scripts and pre-registrations in this snapshot. Documents that the issue log cites but this release does not include link to the monorepo at commit `578440b`.
 
 ## Fetching the external material
 
@@ -82,11 +82,34 @@ LEXICON_OUT=store/lexicon-rebuild uv run --no-project --python 3.12 --with panda
 
 ## Licences
 
-- **Code:** MIT (`LICENSE`).
-- **Wiktionary-derived data** (`data/lexicon/*_nouns.csv`, `data/stimuli/phase2_final_v4.csv`, candidate lists): CC BY-SA 4.0 (Wiktionary, via kaikki.org).
-- **Glasgow Norms:** CC BY 4.0; fetched, not shipped.
-- **External inputs:** the upstream checkouts and pretrained vectors are fetched separately under their respective terms. The [`debiaswe` repository](https://github.com/tolga-b/debiaswe) publishes an MIT licence. The label-audit tables report individual words and labels from Zhou et al. and Omrani
-  Sabbaghi & Caliskan alongside our audit annotations. See the [file-level citations and licence evidence](docs/PROVENANCE.md#noun-list-sources-for-the-label-audits).
+- **Code:** MIT ([`LICENSE`](LICENSE)).
+- **Data, results and documents** (`data/`, `results/`, `docs/`): CC BY-SA 4.0, because the word lists are built from Wiktionary (via kaikki.org) and carry `wordfreq` frequencies, both CC BY-SA 4.0. The exceptions below are not covered by this licence.
+- **Third-party word lists, not covered by this licence:**
+  - `results/label_audit_es/word_labels.csv`, `results/label_audit_fr/word_labels.csv` and the word examples in their `summary.json` files reproduce the Spanish and French noun lists of Zhou et al. (2019) and Omrani Sabbaghi & Caliskan (2022). Both upstream repositories publish these lists without a licence; see the [licence evidence](docs/PROVENANCE.md#licence-evidence).
+  - The `wb_score_1990` column of `data/wp_cues_frozen_v1.csv` holds Williams & Best (1990) adjective scores as compiled by Garg et al. (2018), whose repository also has no licence.
+  - Other result tables name individual words from these lists where a result needs them.
+
+  They are included so the audits and analyses can be checked. Reuse beyond that may need permission from the original authors.
+- **Glasgow Norms:** the `glasgow_gend` column of `data/wp_cues_frozen_v1.csv` reproduces GEND ratings for the cue words from Scott et al. (2019), CC BY 4.0. The full norms file is fetched, not shipped ([instructions](docs/FETCH-GLASGOW.md)).
+- **Labour statistics** (`data/occupation_mapping_v1.csv`): `bls_pct_women` is from the US Bureau of Labor Statistics, Current Population Survey annual averages, Table 11 (US government work, public domain). `eu27_pct_women`, `es_pct_women` and `fr_pct_women` are from Eurostat, EU Labour Force Survey, employed persons by occupation at ISCO-08 two-digit level (`lfsa_egai2d`), 2024, reused with attribution under the European Commission's reuse policy.
+- **External inputs:** the upstream checkouts and pretrained vectors are fetched separately under their own terms. The [`debiaswe` repository](https://github.com/tolga-b/debiaswe) publishes an MIT licence; the MUSE repository and dictionaries are CC BY-NC 4.0. See the [file-level citations and licence evidence](docs/PROVENANCE.md#noun-list-sources-for-the-label-audits).
+
+## Data sources
+
+Cite these if you reuse the corresponding inputs. Full entries are in [`CITATION.cff`](CITATION.cff).
+
+- **Original study and code:** Zhou, Shi, Zhao, Huang, Chen, Cotterell & Chang (2019), *Examining Gender Bias in Languages with Grammatical Gender*, EMNLP-IJCNLP. https://doi.org/10.18653/v1/D19-1531
+- **Noun lists and notebook (label audits, rerun):** Omrani Sabbaghi & Caliskan (2022), *Measuring Gender Bias in Word Embeddings of Gendered Languages Requires Disentangling Grammatical Gender Signals*, AIES. https://doi.org/10.1145/3514094.3534176
+- **Aligned embeddings and dictionaries:** Conneau, Lample, Ranzato, Denoyer & Jégou (2018), *Word Translation Without Parallel Data*, ICLR. https://arxiv.org/abs/1710.04087
+- **fastText vectors:** Bojanowski, Grave, Joulin & Mikolov (2017), *Enriching Word Vectors with Subword Information*, TACL 5. https://doi.org/10.1162/tacl_a_00051; Grave, Bojanowski, Gupta, Joulin & Mikolov (2018), *Learning Word Vectors for 157 Languages*, LREC. https://aclanthology.org/L18-1550/
+- **Hard-debias word lists:** Bolukbasi, Chang, Zou, Saligrama & Kalai (2016), *Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings*, NeurIPS. https://arxiv.org/abs/1607.06520
+- **Lexicons:** English Wiktionary contributors, via Ylonen (2022), *Wiktextract: Wiktionary as Machine-Readable Structured Data*, LREC. https://aclanthology.org/2022.lrec-1.140/
+- **Word frequencies:** Speer (2022), *wordfreq* v3.0. https://doi.org/10.5281/zenodo.7199437
+- **Animacy:** Miller (1995), *WordNet: A Lexical Database for English*, Communications of the ACM 38(11). https://doi.org/10.1145/219717.219748, accessed through NLTK (Bird, Klein & Loper 2009, *Natural Language Processing with Python*, O'Reilly).
+- **Glasgow Norms:** Scott, Keitel, Becirspahic, Yao & Sereno (2019), *The Glasgow Norms: Ratings of 5,500 Words on Nine Scales*, Behavior Research Methods 51. https://doi.org/10.3758/s13428-018-1099-3
+- **Cue adjectives and stereotype scores:** Garg, Schiebinger, Jurafsky & Zou (2018), *Word Embeddings Quantify 100 Years of Gender and Ethnic Stereotypes*, PNAS 115(16). https://doi.org/10.1073/pnas.1720347115; Williams & Best (1990), *Measuring Sex Stereotypes: A Multination Study* (rev. ed.), Sage.
+- **Word similarity:** Camacho-Collados, Pilehvar, Collier & Navigli (2017), *SemEval-2017 Task 2: Multilingual and Cross-lingual Semantic Word Similarity*. https://doi.org/10.18653/v1/S17-2002
+- **Occupation shares:** US Bureau of Labor Statistics, *Labor Force Statistics from the Current Population Survey*, annual averages, Table 11; Eurostat, *Employed persons by detailed occupation (ISCO-08 two digit level)*, `lfsa_egai2d`.
 
 ## Cite
 

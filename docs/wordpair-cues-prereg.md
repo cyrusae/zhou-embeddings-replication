@@ -9,7 +9,7 @@ Zhou et al.'s Table 2 test ("good : doctor = buena : ?") uses seven adjective cu
 feminine (Z17). Our rerun added Zhou's own adjectives in feminine form, but that is only three
 feminine cues in Spanish (*trabajadora, buena, mala*), and the main quantity, **intrusion** (the
 masculine occupation form retrieved better than the feminine one even when the cue is feminine),
-came out 0.236 [−0.011, 0.449] (`wordpair-mechanism-prereg.md` Part A). The cue side is the
+came out 0.236 [−0.011, 0.449] ([`wordpair-mechanism-prereg.md`](https://github.com/cyrusae/gender/blob/578440bdba82bffaeb486ea7fbc2220ffa6d1dea/embeddings/docs/wordpair-mechanism-prereg.md) in the monorepo, Part A). The cue side is the
 fragile part. Nothing in the test needs only seven adjectives: any adjective that can describe a
 person and has distinct masculine and feminine forms works.
 
