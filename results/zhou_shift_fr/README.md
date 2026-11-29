@@ -1,6 +1,6 @@
 # Zhou et al. (2019) French Shift Ori, rebuilt (2026-11-08)
 
-`embeddings/scripts/zhou_shift.py fr`: MUSE `wiki.multi.fr.vec` (50k), the repo's 23 French
+[`scripts/zhou_shift.py`](../../scripts/zhou_shift.py) with `fr`: MUSE `wiki.multi.fr.vec` (50k), the repo's 23 French
 occupation pairs, French definitional pairs (also the attribute words, as notebook cell 215).
 
 | quantity | Table 1 (FR) | notebook's own saved output | rebuilt |

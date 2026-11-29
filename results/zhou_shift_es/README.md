@@ -1,6 +1,6 @@
 # Zhou et al. (2019) Spanish Shift Ori, rebuilt (2026-11-08)
 
-`embeddings/scripts/zhou_shift.py`: MUSE `wiki.multi.es.vec` (first 50k words), the repo's 58
+[`scripts/zhou_shift.py`](../../scripts/zhou_shift.py): MUSE `wiki.multi.es.vec` (first 50k words), the repo's 58
 occupation pairs, 10 definitional pairs, `masculine_nouns_es`/`feminine_nouns_es`. Their repo has
 no mitigated embeddings, so Shift Ori is re-implemented from the paper (§3.1–3.2) and notebook.
 

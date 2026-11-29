@@ -5,6 +5,12 @@ midpoint (a + b) / 2 instead of the notebook's a + b / 2 when building the seman
 Shift and Hybrid). Switch and output override committed before the run (28e81a4). Original-space rows
 are unaffected by construction and identical.
 
+Run this from the repository root.
+
+```sh
+ZHOU_CENTRE=midpoint WP_CUES_OUT=results/wordpair_cues_midpoint uv run --no-project --python 3.12 --with numpy,pandas,scikit-learn python scripts/wordpair_cues.py
+```
+
 | | Published centring | Midpoint centring |
 |---|---|---|
 | ES Shift − Original, intrusion | −0.109 | −0.103 [−0.141, −0.067], reduces |

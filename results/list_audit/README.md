@@ -32,6 +32,17 @@ occupations they flag three: *conservateur* ('conservative; preservative', alrea
 *serveur* ('server') and *ouvrier* ('operator'). Rerun in a sandbox without *serveur* and *ouvrier* (20
 occupations; outputs in `fr_flagged/`, released centring as frozen):
 
+For the cue-test rerun, use a scratch copy of the repository with the full upstream French
+occupation list. In `data/occupation_mapping_v1.csv`, set `clean_keep` to `False` on the French
+rows for *serveur* and *ouvrier*. Leave *conservateur* excluded. Keep the original row order so
+`wordpair_cues.py` can match the mapping to the upstream list. Run this from the scratch copy's root.
+
+```sh
+ZHOU_CENTRE=notebook WP_CUES_OUT=results/list_audit/fr_flagged/wordpair_cues uv run --no-project --python 3.12 --with numpy,pandas,scikit-learn python scripts/wordpair_cues.py
+```
+
+The [run log](fr_flagged/run.log) records the successful retry with this setup.
+
 | Study | Frozen (22 or 23 occupations) | Without serveur, ouvrier (20) | Verdicts |
 |---|---|---|---|
 | Zero point, French, native attributes | −1.53 [−3.25, 0.41] (23); −1.91 [−3.34, −0.39] (22 clean) | **−1.44 [−3.03, 0.33] inconclusive** | borderline confirmed: flips with one or two occupations |

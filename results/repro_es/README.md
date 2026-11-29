@@ -1,9 +1,18 @@
 # Reproduction: Omrani Sabbaghi & Caliskan (2022) notebook, Spanish (2026-11-08)
 
-`main.ipynb` from `external/GG_Disentangling` (commit 725d813) executed unchanged with `lang = "es"`,
-fastText Common Crawl `cc.es.300.vec` (store, checksummed). Executed copy with all outputs: `main_es_executed.ipynb` (the xlsx/txt files it
-wrote into the clone's `Results/` were discarded when the upstream originals were restored). Environment: Python 3.12, current numpy/scipy/
-scikit-learn/pandas (uv, no pins; the repo has no requirements file). Mac CPU, ~20 min.
+We ran the upstream [Spanish notebook](https://github.com/shivaomrani/GG_Disentangling/blob/725d813/main.ipynb)
+with its default `lang = "es"` and the Spanish fastText Common Crawl vectors (`cc.es.300.vec`).
+The run used Python 3.12 and unpinned dependencies on a Mac CPU and took about 20 minutes.
+
+To rerun from the repository root, follow the [external setup](../../README.md#fetching-the-external-material)
+for `GG_Disentangling` at `725d813`, including the `WITH_FASTTEXT=1` download, then run:
+
+```sh
+uv run --no-project --python 3.12 --with numpy,scipy,scikit-learn,pandas,openpyxl,statsmodels,matplotlib,nbconvert,ipykernel python scripts/repro_es.py
+```
+
+The runner executes a scratch copy and saves the notebook to `$EMB_STORE/repro_es/main_es_executed.ipynb`
+(`store/repro_es/` by default). This release preserves the comparison below.
 
 | output | upstream saved | rerun |
 |---|---|---|

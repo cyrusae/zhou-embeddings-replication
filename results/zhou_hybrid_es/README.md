@@ -1,6 +1,6 @@
 # Zhou et al. (2019) Spanish De-Align and Hybrid Ori, rebuilt (2026-11-08)
 
-`embeddings/scripts/zhou_hybrid.py`. English MUSE (200k) hard-debiased with Bolukbasi et al.'s
+[`scripts/zhou_hybrid.py`](../../scripts/zhou_hybrid.py). English MUSE (200k) hard-debiased with Bolukbasi et al.'s
 procedure (debiaswe 6bb03ee data: 10 definitional pairs, 1,441 gender-specific words, 52 equalize
 pairs → 43 present with case variants), then Spanish MUSE mapped onto it by orthogonal Procrustes
 on 5,000 es-en dictionary pairs (MUSE supervised alignment's standard method; the paper doesn't

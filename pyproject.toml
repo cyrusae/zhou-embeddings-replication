@@ -2,7 +2,7 @@
 name = "zhou-embeddings-replication"
 version = "0.1.0"
 description = "Static-embedding replication and extension of Zhou et al. (2019) on grammatical and social gender"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT (code); data derived from Wiktionary is CC BY-SA 4.0" }
 # Imports used by scripts/*.py (checked by grep, 2026-11-10). Scripts are run as
 # `python scripts/<name>.py` or with `uv run --no-project --with ...`; no package is built.
@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-notebooks = ["nbconvert", "ipykernel"]  # scripts/gg_dump.py, scripts/gg_heldout.py execute notebooks
+notebooks = ["nbconvert", "ipykernel", "openpyxl", "statsmodels"]  # scripts/repro_es.py
 
 [tool.uv]
 package = false

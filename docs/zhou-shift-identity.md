@@ -91,11 +91,14 @@ attribute axis orthogonal to d_s. It doesn't depend on which word of a pair is "
 
 ## 4. Numbers to reproduce
 
-`embeddings/scripts/zhou_construct.py` → `embeddings/results/zhou_construct.json` (MUSE
+[`scripts/zhou_construct.py`](../scripts/zhou_construct.py) writes
+[`results/zhou_construct.json`](../results/zhou_construct.json) (MUSE
 `wiki.multi.{es,fr}.vec`, first 50k words; LinearSVC grammatical direction, which reproduces the
 paper's 0.389, see Z1).
 
-## 5. Blind check (fresh Claude Sonnet agent, no access to this repo; `~/zhou-blind-check-claude/REPORT.md`, 2026-11-08)
+## 5. Claude Sonnet blind check (2026-11-08)
+
+See the [Claude Sonnet report](blind-checks/targeted-REPORT-claude-sonnet.md).
 
 Verdicts PARTLY / PARTLY / PARTLY. Refinements adopted here (spot-checked against the notebook):
 - **Same-sign branch:** if T_m, T_f have the same sign after Shift, the statistic equals |T_m − T_f|,
@@ -116,7 +119,9 @@ Verdicts PARTLY / PARTLY / PARTLY. Refinements adopted here (spot-checked agains
 - The agent's own reconstruction gave 0.1155 (not 0.3087) because it didn't have our d_s/pair
   choices; the identity matched to machine precision on its numbers too.
 
-## 6. Second blind check (Gemini, different model family; `~/zhou-blind-check/REPORT.md`, 2026-11-08)
+## 6. Gemini blind check (2026-11-08)
+
+See the [Gemini report](blind-checks/targeted-REPORT-gemini-flash.md).
 
 Verdicts CONFIRMED / CONFIRMED / CONFIRMED, with its own derivation, code and cell citations (it
 matched the original 3.6918 exactly and the identity to 3.6e-15 across 10 random directions).

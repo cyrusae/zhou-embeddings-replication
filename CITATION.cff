@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite it as below."
+message: "Please cite this release and the references for any upstream data you use. See docs/PROVENANCE.md for file-level citations."
 title: "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)"
 type: software
 version: 0.1.0
@@ -8,9 +8,9 @@ authors:
   - family-names: "Eosphoros"
     given-names: "Cyrus"
     affiliation: "Seattle University"
-license: MIT   # code only; data/ is CC-BY-SA-4.0 (Wiktionary-derived), see README
+license: MIT   # Project software. See README for data and external input terms.
 repository-code: "https://github.com/cyrusae/zhou-embeddings-replication"
-abstract: "Reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender: code, frozen word lists and results for every number and figure in the accompanying paper."
+abstract: "Reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender. The release includes MIT-licensed analysis code, frozen word lists, and results. Wiktionary-derived data are CC BY-SA 4.0. See the README for external inputs and provenance."
 keywords:
   - word embeddings
   - grammatical gender
@@ -43,7 +43,8 @@ references:
         given-names: "Kai-Wei"
     collection-title: "Proceedings of EMNLP-IJCNLP 2019"
     year: 2019
-    url: "https://arxiv.org/abs/1909.02224"
+    doi: "10.18653/v1/D19-1531"
+    url: "https://aclanthology.org/D19-1531/"
   - type: conference-paper
     title: "Measuring Gender Bias in Word Embeddings of Gendered Languages Requires Disentangling Grammatical Gender Signals"
     authors:
@@ -54,3 +55,39 @@ references:
     collection-title: "Proceedings of AIES 2022"
     year: 2022
     doi: "10.1145/3514094.3534176"
+  - type: data
+    title: "Bias_in_Gendered_Languages: Spanish and French masculine and feminine noun lists"
+    authors:
+      - family-names: "Zhou"
+        given-names: "Pei"
+      - family-names: "Shi"
+        given-names: "Weijia"
+      - family-names: "Zhao"
+        given-names: "Jieyu"
+      - family-names: "Huang"
+        given-names: "Kuan-Hao"
+      - family-names: "Chen"
+        given-names: "Muhao"
+      - family-names: "Cotterell"
+        given-names: "Ryan"
+      - family-names: "Chang"
+        given-names: "Kai-Wei"
+    commit: "63927020d3fa02f05096d757abef419d32848591"
+    url: "https://github.com/shaoxia57/Bias_in_Gendered_Languages/tree/63927020d3fa02f05096d757abef419d32848591"
+  - type: data
+    title: "GG_Disentangling: Spanish and French masculine and feminine noun lists"
+    authors:
+      - family-names: "Omrani Sabbaghi"
+        given-names: "Shiva"
+      - family-names: "Caliskan"
+        given-names: "Aylin"
+    commit: "725d81329226dc5943c06baba803985282fb397d"
+    url: "https://github.com/shivaomrani/GG_Disentangling/tree/725d81329226dc5943c06baba803985282fb397d/data/nouns"
+  - type: conference-paper
+    title: "Wiktextract: Wiktionary as Machine-Readable Structured Data"
+    authors:
+      - family-names: "Ylonen"
+        given-names: "Tatu"
+    collection-title: "Proceedings of the Thirteenth Language Resources and Evaluation Conference"
+    year: 2022
+    url: "https://aclanthology.org/2022.lrec-1.140/"

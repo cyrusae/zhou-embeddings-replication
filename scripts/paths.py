@@ -2,13 +2,12 @@
 
 STORE is the large-file store (embeddings, NLTK data, Glasgow norms). Override with the
 EMB_STORE environment variable; the default is ./store relative to the working directory
-(git-ignored). Layout mirrors the monorepo's external-drive store:
+(git-ignored). Layout:
     $EMB_STORE/muse/            MUSE aligned vectors wiki.multi.{en,es,fr,de}.vec + dictionaries/
     $EMB_STORE/fasttext_cc/     fastText Common Crawl cc.{es,fr,de,it,pl,en}.300.vec
-    $EMB_STORE/glasgow/         Glasgow Norms (not redistributable; see docs/FETCH-GLASGOW.md)
+    $EMB_STORE/glasgow/         Glasgow Norms (see docs/FETCH-GLASGOW.md)
     $EMB_STORE/nltk_data/       NLTK WordNet corpus (downloaded on first use)
-    $EMB_STORE/kaikki/          kaikki.org Wiktionary dumps (Spanish, French, English JSONL); only for
-                                rebuilding candidate lists (wp_cues_*, wp_persons_*), not for scoring
+    $EMB_STORE/kaikki/          kaikki.org Wiktionary dumps for rebuilding lexicons and candidate lists
     $EMB_STORE/person_adjectives/  person-adjective lists collected by Garg et al. 2018 (cue builder only)
 """
 

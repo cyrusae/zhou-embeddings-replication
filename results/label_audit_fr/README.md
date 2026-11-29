@@ -4,6 +4,10 @@
 (`data/lexicon/fr_nouns.csv`). French counterpart of the label audit in `label_audit_es/` (no
 ending-exception test). Prompted by the PI asking whether appendix B13 (noun-list quality) covers French.
 
+`word_labels.csv` has one row per distinct word and label within each source. `summary.json` includes
+counts and selected examples. Cite the original papers and the pinned French list files for the
+`zhou2019` and `omrani2022` rows. See the [source citations and licence evidence](../../docs/PROVENANCE.md#noun-list-sources-for-the-label-audits).
+
 | | Zhou et al. 2019 | Omrani Sabbaghi & Caliskan 2022 |
 |---|---|---|
 | distinct words | 10,111 | 11,776 |

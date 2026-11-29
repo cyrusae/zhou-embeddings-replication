@@ -1,7 +1,9 @@
 # Label audit + ending-exception test, Spanish (exploratory, 2026-11-08)
 
-`embeddings/scripts/label_audit.py`. Gold = our Wiktionary lexicon (`data/lexicon/es_nouns.csv`).
-`word_labels.csv` has every distinct word with its category; `summary.json` the numbers.
+[`scripts/label_audit.py`](../../scripts/label_audit.py). Gold = our Wiktionary lexicon (`data/lexicon/es_nouns.csv`).
+`word_labels.csv` has one row per distinct word and label within each source. `summary.json` includes
+counts and selected examples. Cite the original papers and the pinned Spanish list files for the
+`zhou2019` and `omrani2022` rows. See the [source citations and licence evidence](../../docs/PROVENANCE.md#noun-list-sources-for-the-label-audits).
 
 ## Label audit (distinct words in each paper's Spanish masculine + feminine lists)
 

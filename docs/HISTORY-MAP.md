@@ -1,30 +1,32 @@
-# History map: monorepo to standalone repo
+# History map for the earlier embeddings split
 
-This repo was made from the author's research monorepo `cyrusae/gender` with
-`git subtree split -P embeddings` (monorepo branch `embeddings-split`), then `git pull` into a fresh
-repo. The history of `embeddings/` is kept commit for commit, so each old commit has a new
-hash. The two sides were paired by order (topological, oldest first). For every pair, the
+The paper cites the author's research monorepo `cyrusae/gender`, under `embeddings/`. An earlier
+`git subtree split -P embeddings` on the `embeddings-split` branch assigned new hashes to those
+commits. The two histories were paired by order (topological, oldest first). For every pair, the
 `embeddings/` tree hash in the monorepo commit equals the root tree hash of the new commit, so
-the pairing is verified by content, not by order alone.
+the pairing was verified by content.
 
-Commits added after the split (scaffolding, PROVENANCE, README, paths) are not in the table below.
+The Git history of this release starts with the source snapshot `ecc4b34`. To inspect the original
+commits or verify their dates, a reader needs access to the monorepo or earlier split. For the
+materials in this release, see the included [zero-point pre-registration](zhou-zero-point-prereg.md),
+[word-pair cues pre-registration](wordpair-cues-prereg.md), and the [README's results index](../README.md#what-is-where).
 
-Prereg hashes quoted in `docs/*prereg*.md` (monorepo hash to new hash):
+Pre-registration milestones from the wider study (monorepo hash to earlier split hash):
 
 - `1be8c7a` -> `1147fcb`  C1 analysis script (before first run)
 - `20a066e` -> `d9e6980`  Gender ValNorm Addendum B runner (before first run)
 - `3dbc629` -> `f9e155e`  Word-pair mechanism scoring script (before any Part B score)
-- `48f47a6` -> `1b4f578`  Crime probe ADOPTED; lists frozen; scoring script committed before any
-- `52cc9ed` -> `e593a25`  Generic-masculine prereg ADOPTED; pairs frozen; scoring script before 
+- `48f47a6` -> `1b4f578`  Crime probe adopted; lists frozen; scoring script committed before scoring
+- `52cc9ed` -> `e593a25`  Generic-masculine prereg adopted; pairs frozen; scoring script committed before scoring
 - `64b4b4e` -> `e537939`  Gender ValNorm Omrani-arm analysis script (before results)
 - `a40cd18` -> `bfd71b0`  Zhou zero-point scoring script (before any score)
 - `b9cd402` -> `8f6998d`  Gender ValNorm MUSE-arm runner (before first run)
 - `cd7693c` -> `110e7f9`  Zhou word-pair rerun: reconstruction, fixed, feminine cues; Z17 update
 - `fc382f4` -> `7c01865`  C1 runner generalised to French (Addendum A), before the French run
 
-Full mapping (monorepo hash, new hash, subject):
+Full historical mapping (monorepo hash, earlier split hash, subject):
 
-| monorepo | standalone | subject |
+| monorepo | earlier split | subject |
 |---|---|---|
 | `98cac54d891be0cf9d5ee12382e8fceec8ab0d25` | `a7ecd1128573a3d62483fc9c930367898acb9008` | Reorganise for navigation: preregs grouped by study (base/followups/instruct), design PDF moved under docs/design/base, README study map, embeddings/ study scaffold |
 | `9e1349689b31ed30b3e423b1229abcd2df889162` | `eeff229b43f72937d5fe79c57c45625d5ce39e06` | embeddings: note cloned GG_Disentangling (Omrani Sabbaghi & Caliskan 2022) |
