@@ -1,4 +1,6 @@
-# Glasgow Norms (not redistributed here)
+# Glasgow Norms
+
+The full norms file is not redistributed here. `data/wp_cues_frozen_v1.csv` does carry the GEND rating for each cue word that has one (column `glasgow_gend`), under the norms' CC BY 4.0 licence.
 
 The word-pair cue and mechanism analyses read `glasgow_norms_scott2019.csv` from the Glasgow Norms
 (Scott, Keitel, Becirspahic, Yao & Sereno 2019, Behavior Research Methods).

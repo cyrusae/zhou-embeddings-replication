@@ -1,9 +1,9 @@
 [project]
 name = "zhou-embeddings-replication"
-version = "0.1.0"
+version = "0.2.0"
 description = "Static-embedding replication and extension of Zhou et al. (2019) on grammatical and social gender"
 requires-python = ">=3.11"
-license = { text = "MIT (code); data derived from Wiktionary is CC BY-SA 4.0" }
+license = { text = "MIT (code); data CC BY-SA 4.0 except third-party word lists (see README)" }
 # Imports used by scripts/*.py (checked by grep, 2026-11-10). Scripts are run as
 # `python scripts/<name>.py` or with `uv run --no-project --with ...`; no package is built.
 dependencies = [
@@ -17,6 +17,7 @@ dependencies = [
 
 [project.optional-dependencies]
 notebooks = ["nbconvert", "ipykernel", "openpyxl", "statsmodels"]  # scripts/repro_es.py
+lexicon = ["tqdm", "wordfreq"]  # scripts/lexicon_build.py (with pandas and nltk above)
 
 [tool.uv]
 package = false

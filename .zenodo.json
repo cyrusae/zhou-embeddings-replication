@@ -1,0 +1,56 @@
+{
+  "upload_type": "software",
+  "title": "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)",
+  "version": "0.2.0",
+  "creators": [
+    {
+      "name": "Eosphoros, Cyrus",
+      "affiliation": "Seattle University"
+    }
+  ],
+  "description": "<p>Code, frozen word lists and results accompanying a reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender (EMNLP-IJCNLP 2019).</p><p>The repository reruns the authors' released code on MUSE-aligned fastText embeddings for Spanish and French and reproduces the paper's Table 1, Table 2 and Figures 1 to 4. It adds two pre-registered analyses (a fair zero point for the bias measure, and an expanded-cue word-pair retrieval test), corrected attribute word lists, audits of the noun and occupation lists, and a numbered log of issues found in the upstream materials (docs/upstream-issues.md).</p><p>Each result folder is produced by one script; the README's table maps every table and figure to its folder and script. Large and third-party inputs are not included: the README gives fetch commands, pinned upstream commits and checksums.</p><p>Development took place in the public research monorepo cyrusae/gender (folder embeddings/), whose history records that each scoring script and frozen list was committed before it was run. docs/HISTORY-MAP.md maps the commit hashes cited in the accompanying paper to that history.</p><p>Licences: code under MIT; data, results and documents under CC BY-SA 4.0, except third-party word lists (the label-audit noun lists and the Williams and Best scores), which the README lists and which are not covered by either licence.</p>",
+  "keywords": [
+    "word embeddings",
+    "grammatical gender",
+    "gender bias",
+    "bias measurement",
+    "reproducibility",
+    "replication",
+    "Spanish",
+    "French",
+    "fastText",
+    "cross-lingual embeddings",
+    "Python"
+  ],
+  "license": "MIT",
+  "notes": "Code: MIT. Data, results and documents: CC BY-SA 4.0, except the third-party word lists listed in the README's Licences section.",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.18653/v1/D19-1531",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "arXiv:1909.02224",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/shaoxia57/Bias_in_Gendered_Languages",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1145/3514094.3534176",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://github.com/cyrusae/gender",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}
