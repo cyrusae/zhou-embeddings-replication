@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "creators": [
     {
       "name": "Eosphoros, Cyrus",

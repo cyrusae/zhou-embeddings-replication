@@ -115,4 +115,4 @@ Cite these if you reuse the corresponding inputs. Full entries are in [`CITATION
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643613.svg)](https://doi.org/10.5281/zenodo.24643613)
 
-Release v0.2.0 is archived on Zenodo as [doi:10.5281/zenodo.24643613](https://doi.org/10.5281/zenodo.24643613). Full citation metadata, including the upstream data sources, is in [`CITATION.cff`](CITATION.cff).
+Every release is archived on Zenodo under the concept DOI [doi:10.5281/zenodo.24643613](https://doi.org/10.5281/zenodo.24643613), which resolves to the latest version; the Zenodo record lists the DOI for each individual version. Full citation metadata, including the upstream data sources, is in [`CITATION.cff`](CITATION.cff).
