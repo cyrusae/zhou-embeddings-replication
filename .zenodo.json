@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Eosphoros, Cyrus",
-      "affiliation": "Seattle University"
+      "affiliation": "Seattle University",
+      "orcid": "0009-0007-2630-4802"
     }
   ],
   "description": "<p>Code, frozen word lists and results accompanying a reproduction and reanalysis of Zhou et al. (2019), Examining Gender Bias in Languages with Grammatical Gender (EMNLP-IJCNLP 2019).</p><p>The repository reruns the authors' released code on MUSE-aligned fastText embeddings for Spanish and French and reproduces the paper's Table 1, Table 2 and Figures 1 to 4. It adds two pre-registered analyses (a fair zero point for the bias measure, and an expanded-cue word-pair retrieval test), corrected attribute word lists, audits of the noun and occupation lists, and a numbered log of issues found in the upstream materials (docs/upstream-issues.md).</p><p>Each result folder is produced by one script; the README's table maps every table and figure to its folder and script. Large and third-party inputs are not included: the README gives fetch commands, pinned upstream commits and checksums.</p><p>Development took place in the public research monorepo cyrusae/gender (folder embeddings/), whose history records that each scoring script and frozen list was committed before it was run. docs/HISTORY-MAP.md maps the commit hashes cited in the accompanying paper to that history.</p><p>Licences: code under MIT; data, results and documents under CC BY-SA 4.0, except third-party word lists (the label-audit noun lists and the Williams and Best scores), which the README lists and which are not covered by either licence.</p>",
