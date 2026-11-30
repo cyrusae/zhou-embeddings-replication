@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this release and the references for any upstream data you use. See docs/PROVENANCE.md for file-level citations."
 title: "zhou-embeddings-replication: reproduction and reanalysis of Zhou et al. (2019)"
 type: software
-version: 0.2.0
+version: 0.2.1
 date-released: 2026-11-29
 doi: "10.5281/zenodo.24643613"
 authors:
@@ -13,7 +13,7 @@ authors:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24643613"
-    description: "Zenodo archive of release v0.2.0"
+    description: "Zenodo concept DOI, covering all archived releases"
 license:
   - MIT          # code
   - CC-BY-SA-4.0 # data, results, docs; third-party word lists excepted, see README
