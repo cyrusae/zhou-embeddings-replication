@@ -22,11 +22,15 @@ The repository includes the analysis scripts, frozen inputs, results and checks 
 | Masculine lead by cue type | `wordpair_cue_gradient` | `wordpair_cue_gradient.py` (`ZHOU_CENTRE`) |
 | Worked example | `wordpair_examples` | `wordpair_examples.py` |
 | Word-pair test as counts (top-1, which form wins) | `wordpair_counts` | `wordpair_counts.py` (`ZHOU_CENTRE`) |
-| Corrected attribute lists (deviation D1) | `attrfix_sensitivity` | affected scripts; see its README |
+| Corrected attribute lists, primary: Spanish *tío* + *femenino*, French de-duplicated (deviations D1, D3) | `attrfix_femenino` (French: `attrfix_sensitivity`) | affected scripts; see its README |
+| Earlier corrected Spanish list, *tío* + *femenina* (sensitivity since v0.3.0) | `attrfix_sensitivity` | affected scripts with `ZHOU_ATTR=corrected_femenina` |
 | Flagged occupations removed (§4.5) | `list_audit` | sandbox reruns; see its README |
 | Epicene-anchor check (§4.5) | `epicene_check` | sandbox reruns; see its README |
 | *masculino/femenina* check | `z23_check` | `z23_check.py` |
 | Unit-length check | `unit_norm_check.csv` | `check_unit_norm.py` |
+| Permutation *p* under strict ">" vs "≥" (§3.1, Table C.1; exploratory) | `p_convention` | `p_convention.py` |
+| MWEAT's zero: origin vs the attribute lists' midpoint (§3.1; exploratory) | `zero_point_midpoint` | `zero_point_midpoint.py` |
+| Table 2 translation gain split into dropped queries and candidate-set size (B15; exploratory) | `zhou_sec43_44/b15_decomposition.csv` | `b15_decomposition.py` |
 | Noun-list label audits | `label_audit_es`, `label_audit_fr` | `label_audit.py`, `label_audit_fr.py` |
 | Figures 1–4 redrawn | `zhou_figures`, `paperA_zhou_figs` | `zhou_figures.py`, `paperA_zhou_figs.py` |
 | Figures F2–F4, De-Align figure | `paperA_figures`, `dealign_figure` | `paperA_figures.py`, `dealign_figure.py` |
@@ -37,7 +41,21 @@ Every figure script also writes each panel as its own PNG (`*_a.png`, `*_b.png`,
 
 **Word lists** (`data/`): frozen lists used for scoring (`*_frozen_v1.csv`, `occupation_mapping_v1.csv`, `c1_nouns_*_v1.csv`) and the candidate and review files they were frozen from (`*_v0*.csv`), so each list can be traced from rule to review to freeze. Builders: `zero_ref_lists.py`, `zero_ref_freeze.py` (zero-point anchors), `wp_cues_build.py`, `wp_cues_extras.py` (cues).
 
-**Defaults:** corrected attribute lists (`ZHOU_ATTR=published` reproduces the frozen originals); the released code's PCA centring (`ZHOU_CENTRE=midpoint` gives the centring the paper describes). Folders that use attribute words and predate the correction (the Table 1 reproductions `zhou_shift_*`, `zhou_hybrid_es`, `zhou_construct.json`, `zhou_sec43_44`, `zhou_figures`, and the pre-registered `zhou_zero_point_*`) were produced with the published lists: rerun them with `ZHOU_ATTR=published` to use the historical inputs (the Spanish zero-point result was checked). Corrected-list results from the sensitivity reruns are in `results/attrfix_sensitivity/`. Run analyses in a separate copy if you want to keep the archived result files for comparison. The word-pair studies use no attribute words.
+**Defaults:** corrected attribute lists, with Spanish *femenino* since v0.3.0 (`ZHOU_ATTR=published` reproduces the frozen originals; `ZHOU_ATTR=corrected_femenina` the v0.2 corrected list); the released code's PCA centring (`ZHOU_CENTRE=midpoint` gives the centring the paper describes). Folders that use attribute words and predate the correction (the Table 1 reproductions `zhou_shift_*`, `zhou_hybrid_es`, `zhou_construct.json`, `zhou_sec43_44`, `zhou_figures`, and the pre-registered `zhou_zero_point_*`) were produced with the published lists: rerun them with `ZHOU_ATTR=published` to use the historical inputs (the Spanish zero-point result was checked). Corrected-list results for those folders are in `results/attrfix_femenino/` (primary) and `results/attrfix_sensitivity/` (v0.2 list, and French). Run analyses in a separate copy if you want to keep the archived result files for comparison. The word-pair studies use no attribute words.
+
+## Changes in v0.3.0 (2026-12-26)
+
+- **Spanish corrected attribute list restores *femenino*** (paper deviation D3; issue log Z37). Zhou et al.'s
+  Spanish lists match Project Implicit's Spanish Gender-Science stimuli except for *femenina*, which no Project
+  Implicit Spanish file has. `scripts/zhou_shift.py` and `scripts/paperA_figures.py` now default to *tío* +
+  *femenino*; new outputs in `results/attrfix_femenino/`; regenerated in place: `results/paperA_figures/` (F3) and
+  `results/dealign_figure/`. The v0.2 list (*tío* + *femenina*) stays available as a sensitivity. No primary
+  verdict changes; Table 1's corrected Spanish row becomes 1.92 → 2.11 (released centring) or 1.80 (midpoint).
+- **Three exploratory checks added:** `p_convention` (MWEAT permutation *p* under strict ">" and "≥"),
+  `zero_point_midpoint` (MWEAT's zero is the origin, not the lists' midpoint), and `b15_decomposition` (B15).
+- **Issue log:** O19, O20 and Z37 added; downstream-reuse notes on Z1 and Z6; cross-references on Z19, Z23, Z24.
+- Checked for this release: every script above, run in this repository, reproduces the monorepo outputs byte
+  for byte (figure CSVs and JSON; one CSV differs only in the last printed digit of floats).
 
 ## Commit hashes in the paper
 

@@ -34,13 +34,22 @@ WEAT_F = ["niña", "femenina", "tía", "hija", "esposa", "mujer", "madre", "abue
 # lists are PRIMARY since 2026-11-11 (deviation notes in each prereg) and the default (PI). Set
 # ZHOU_ATTR=published to reproduce Zhou's lists and the frozen result files committed before then
 # (results/c1_*, gvalnorm_*, zhou_zero_point_*, crime_probe_*, zhou_construct*, zhou_sec43_44); the
-# corrected outputs are in results/attrfix_sensitivity/. Rerunning with the default overwrites those
-# frozen files with corrected values.
+# corrected outputs are in results/attrfix_femenino/ (primary since v0.3.0) and results/attrfix_sensitivity/
+# (the earlier corrected list, tío + femenina, kept as a sensitivity). Rerunning with the default overwrites
+# those frozen files with corrected values: copy the new outputs out and `git checkout` the frozen files.
+#
+# v0.3.0 (2026-12-21, PI): the corrected Spanish female list also restores Project Implicit's *femenino*
+# (Zhou et al.'s list has *femenina*, the one departure from that source; docs/upstream-issues.md Z37).
+# ZHOU_ATTR=corrected_femenina gives the v0.2 corrected list (tío + femenina).
 import os as _os  # noqa: E402
 
-CORRECTED = _os.environ.get("ZHOU_ATTR", "corrected") != "published"
+_MODE = _os.environ.get("ZHOU_ATTR", "corrected")
+assert _MODE in ("published", "corrected", "corrected_femenina"), _MODE
+CORRECTED = _MODE != "published"
 if CORRECTED:
     WEAT_M = ["hombre", "niño", "padre", "masculino", "abuelo", "esposo", "hijo", "tío"]
+if _MODE == "corrected":
+    WEAT_F = ["niña", "femenino", "tía", "hija", "esposa", "mujer", "madre", "abuela"]
 
 
 def attributes(lang, defs):
