@@ -17,7 +17,7 @@ dependencies = [
 
 [project.optional-dependencies]
 notebooks = ["nbconvert", "ipykernel", "openpyxl", "statsmodels"]  # scripts/repro_es.py
-lexicon = ["tqdm", "wordfreq"]  # scripts/lexicon_build.py (with pandas and nltk above)
+lexicon = ["tqdm", "wordfreq==3.1.1"]  # scripts/lexicon_build.py (with pandas and nltk above)
 
 [tool.uv]
 package = false
