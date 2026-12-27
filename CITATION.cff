@@ -163,7 +163,7 @@ references:
     year: 2016
     url: "https://arxiv.org/abs/1607.06520"
   - type: software
-    title: "wordfreq"
+    title: "wordfreq"  # latest archived release; this repository uses v3.1.1 (pyproject.toml)
     authors:
       - family-names: "Speer"
         given-names: "Robyn"
