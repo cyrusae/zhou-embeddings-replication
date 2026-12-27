@@ -1,4 +1,9 @@
-# Corrected attribute lists: PRIMARY results from 2026-11-11 (deviation, see each prereg)
+# Corrected attribute lists, v0.2 (*tío* + *femenina*): a SENSITIVITY since v0.3.0
+
+**Since v0.3.0 (2026-12-21) the primary corrected Spanish list also has *femenino*; those outputs are in
+`../attrfix_femenino/`.** This folder keeps the v0.2 corrected outputs (Spanish *tío* + *femenina*; French
+unchanged and still current). Reproduce them with `ZHOU_ATTR=corrected_femenina`. The text below is as of v0.2.
+
 
 Prompted by Z19 (open-ended blind check): Zhou's Spanish male attribute list has *tio* (misspelling,
 rank 35,247) for *tío* (rank 3,243); the French attribute list (their definitional pairs) has
@@ -24,7 +29,7 @@ Duplicates removed but names kept (French only): zero point −1.74 [−3.37, 0.
 crime epicene lean 0.034 [−0.001, 0.073] (inconclusive). The zero-point change doesn't depend on the
 name rule; the crime change does.
 
-Reproduce: the corrected lists are the scripts' default (switch in `scripts/zhou_shift.py`,
+Reproduce (v0.2): the corrected lists were the scripts' default (switch in `scripts/zhou_shift.py`,
 `attributes()`; PI 2026-11-11). `ZHOU_ATTR=published` reproduces the frozen files in the per-study
 result folders, which were made with Zhou's lists. Checked:
 French zero point gives −1.91 (published) and −1.53 (corrected).
