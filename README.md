@@ -93,7 +93,7 @@ Python: `uv run --no-project --python 3.12 --with <packages> python scripts/<nam
 [`scripts/lexicon_build.py`](scripts/lexicon_build.py) reads the Wiktextract dumps in `$EMB_STORE/kaikki/` and writes `data/lexicon/`. Set `LEXICON_OUT` to write to a separate directory.
 
 ```sh
-LEXICON_OUT=store/lexicon-rebuild uv run --no-project --python 3.12 --with pandas,tqdm,nltk,wordfreq python scripts/lexicon_build.py es fr
+LEXICON_OUT=store/lexicon-rebuild uv run --no-project --python 3.12 --with pandas,tqdm,nltk,wordfreq==3.1.1 python scripts/lexicon_build.py es fr
 ```
 
 [`data/lexicon/metadata.json`](data/lexicon/metadata.json) records the dump dates and hashes. The Spanish rebuild checked on 2026-11-28 matched the shipped builder columns except for the `animacy_reason` text for *parca*, whose label matched. The shipped lexicons also preserve two `n_tokens_qwen3*` columns from a related study. The analyses here use the lexical columns.
