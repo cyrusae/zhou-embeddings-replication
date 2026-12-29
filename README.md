@@ -54,6 +54,12 @@ Every figure script also writes each panel as its own PNG (`*_a.png`, `*_b.png`,
 - **Three exploratory checks added:** `p_convention` (MWEAT permutation *p* under strict ">" and "≥"),
   `zero_point_midpoint` (MWEAT's zero is the origin, not the lists' midpoint), and `b15_decomposition` (B15).
 - **Issue log:** O19, O20 and Z37 added; downstream-reuse notes on Z1 and Z6; cross-references on Z19, Z23, Z24.
+- **Follow-ups (2026-12-29):** Z38–Z44 added (inconsistencies within Zhou et al.'s Tables 1 and 2, verified against
+  the published text). `p_convention` gains `PCONV_N` and a within-pair swap null (`PCONV_PAIRED=1`; results in
+  `p_convention_n10000_paired.csv`): with the corrected lists, the original MWEAT is not significant under the
+  within-pair null (ES p = 0.152, FR 0.068). Corrected count in the label audits and Z9: words under both genders
+  were counted once per list (Spanish 430 of 11,803 distinct words, not 860 of 12,233; French 799 of 9,312).
+  `wordfreq` pinned to 3.1.1.
 - Checked for this release: every script above, run in this repository, reproduces the monorepo outputs byte
   for byte (figure CSVs and JSON; one CSV differs only in the last printed digit of floats).
 
