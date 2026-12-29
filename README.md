@@ -54,6 +54,12 @@ Every figure script also writes each panel as its own PNG (`*_a.png`, `*_b.png`,
 - **Three exploratory checks added:** `p_convention` (MWEAT permutation *p* under strict ">" and "≥"),
   `zero_point_midpoint` (MWEAT's zero is the origin, not the lists' midpoint), and `b15_decomposition` (B15).
 - **Issue log:** O19, O20 and Z37 added; downstream-reuse notes on Z1 and Z6; cross-references on Z19, Z23, Z24.
+- **Follow-ups (2026-12-29):** Z38–Z44 added (inconsistencies within Zhou et al.'s Tables 1 and 2, verified against
+  the published text). `p_convention` gains `PCONV_N` and a within-pair swap null (`PCONV_PAIRED=1`; results in
+  `p_convention_n10000_paired.csv`): with the corrected lists, the original MWEAT is not significant under the
+  within-pair null (ES p = 0.152, FR 0.068). Corrected count in the label audits and Z9: words under both genders
+  were counted once per list (Spanish 430 of 11,803 distinct words, not 860 of 12,233; French 799 of 9,312).
+  `wordfreq` pinned to 3.1.1.
 - Checked for this release: every script above, run in this repository, reproduces the monorepo outputs byte
   for byte (figure CSVs and JSON; one CSV differs only in the last printed digit of floats).
 
@@ -93,7 +99,7 @@ Python: `uv run --no-project --python 3.12 --with <packages> python scripts/<nam
 [`scripts/lexicon_build.py`](scripts/lexicon_build.py) reads the Wiktextract dumps in `$EMB_STORE/kaikki/` and writes `data/lexicon/`. Set `LEXICON_OUT` to write to a separate directory.
 
 ```sh
-LEXICON_OUT=store/lexicon-rebuild uv run --no-project --python 3.12 --with pandas,tqdm,nltk,wordfreq python scripts/lexicon_build.py es fr
+LEXICON_OUT=store/lexicon-rebuild uv run --no-project --python 3.12 --with pandas,tqdm,nltk,wordfreq==3.1.1 python scripts/lexicon_build.py es fr
 ```
 
 [`data/lexicon/metadata.json`](data/lexicon/metadata.json) records the dump dates and hashes. The Spanish rebuild checked on 2026-11-28 matched the shipped builder columns except for the `animacy_reason` text for *parca*, whose label matched. The shipped lexicons also preserve two `n_tokens_qwen3*` columns from a related study. The analyses here use the lexical columns.
@@ -122,7 +128,7 @@ Cite these if you reuse the corresponding inputs. Full entries are in [`CITATION
 - **fastText vectors:** Bojanowski, Grave, Joulin & Mikolov (2017), *Enriching Word Vectors with Subword Information*, TACL 5. https://doi.org/10.1162/tacl_a_00051; Grave, Bojanowski, Gupta, Joulin & Mikolov (2018), *Learning Word Vectors for 157 Languages*, LREC. https://aclanthology.org/L18-1550/
 - **Hard-debias word lists:** Bolukbasi, Chang, Zou, Saligrama & Kalai (2016), *Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings*, NeurIPS. https://arxiv.org/abs/1607.06520
 - **Lexicons:** English Wiktionary contributors, via Ylonen (2022), *Wiktextract: Wiktionary as Machine-Readable Structured Data*, LREC. https://aclanthology.org/2022.lrec-1.140/
-- **Word frequencies:** Speer (2022), *wordfreq* v3.0. https://doi.org/10.5281/zenodo.7199437
+- **Word frequencies:** Speer (2022), *wordfreq* v3.0.2. https://doi.org/10.5281/zenodo.7199437 (the latest archived release; we used v3.1.1 from PyPI, pinned in `pyproject.toml`)
 - **Animacy:** Miller (1995), *WordNet: A Lexical Database for English*, Communications of the ACM 38(11). https://doi.org/10.1145/219717.219748, accessed through NLTK (Bird, Klein & Loper 2009, *Natural Language Processing with Python*, O'Reilly).
 - **Glasgow Norms:** Scott, Keitel, Becirspahic, Yao & Sereno (2019), *The Glasgow Norms: Ratings of 5,500 Words on Nine Scales*, Behavior Research Methods 51. https://doi.org/10.3758/s13428-018-1099-3
 - **Cue adjectives and stereotype scores:** Garg, Schiebinger, Jurafsky & Zou (2018), *Word Embeddings Quantify 100 Years of Gender and Ethnic Stereotypes*, PNAS 115(16). https://doi.org/10.1073/pnas.1720347115; Williams & Best (1990), *Measuring Sex Stereotypes: A Multination Study* (rev. ed.), Sage.
